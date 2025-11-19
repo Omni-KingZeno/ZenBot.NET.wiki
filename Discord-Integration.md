@@ -119,18 +119,34 @@ These settings whitelist specific Discord channels by ID for commands and loggin
 
 These settings are for showing an embed to display trade requests.
 - **UseTradeEmbeds**: Toggles whether to display trade embeds for Discord trade requests. Set to None to disable embeds. ``TradeInitialize`` shows the embed when a user requests a Pokemon, while ``TradeComplete`` shows it only when the user completes the trade.
+- **EmbedDisplayedInfo**: Customizable List of what information is displayed in the embed and in what order
+- **UseAlternateLayout**: If true, the embed layout will resemble that of Koi's Tradecord embeds.
 - **ForceEmbedLanguage**: Uses the PKM's language for the embed if set to None. Forces the selected language if one is specified.
 - **UseGenderEmoji**: If true, use GenderEmojiCodes to show emojis for the Gender strings in the Discord embed.
-- **GenderEmojiCodes**: List of emoji id codes for the gender strings in the discord embed. See the [below paragraph](https://github.com/Manu098vm/ManuBot.NET/wiki/Discord-Integration#Get-emoji-ID-codes) to know how to get emoji ID codes.
+- **GenderEmojiCodes**: List of emoji id codes for the gender strings in the discord embed.
+  - Emojis must be named their matching gender followed by `GenderEmoji`. For example: `MaleGenderEmoji`
+  - See the [below paragraph](https://github.com/Manu098vm/ManuBot.NET/wiki/Discord-Integration#Get-emoji-ID-codes) to know how to get emoji ID codes.
 - **UseMoveEmoji**: If true, use TypesEmojiCodes to show emojis for the Move Type strings in the Discord embed.
+- **MoveTypesEmojiCodes**: List of emoji ID codes for the Move Type strings in the discord embed.
+  - All emojis must be named their matching type followed by `TypeEmoji`. For Example: `WaterTypeEmoji`. 
+  - See the [below paragraph](https://github.com/Manu098vm/ManuBot.NET/wiki/Discord-Integration#Get-emoji-ID-codes) for how to get emoji ID codes.
 - **UseTeraEmoji**: If true, use TypesEmojiCodes to show emojis for the Tera Type strings in the Discord embed.
-- **TypesEmojiCodes**: List of emoji id codes for the Move Type and Tera Type strings in the discord embed. See the [below paragraph](https://github.com/Manu098vm/ManuBot.NET/wiki/Discord-Integration#Get-emoji-ID-codes) to know how to get emoji ID codes.
+- **TeraTypesEmojiCodes**: List of emoji ID codes for the Tera Type strings in the discord embed.
+  - All emojis must be named their matching type followed by `TeraEmoji`. For Example: `WaterTeraEmoji`.
+  - See the [below paragraph](https://github.com/Manu098vm/ManuBot.NET/wiki/Discord-Integration#Get-emoji-ID-codes) for how to get emoji ID codes.
 - **ShowMovePP**: If true, show the move PP amount in the Discord embed.
 - **ShowIVs**: If true, show the Pokémon IVs in the Discord embed.
 - **ShowEVs**: If true, show the Pokémon EVs in the Discord embed.
 - **UseAlternateLayout**: if true, an alternate embed layout will be applied.
 
 #### Get emoji ID codes
-To get a Discord emoji code ID, type ``\`` followed by the emoji's name in a server that has the emoji, like ``\:emoji:``. After sending the message, the raw emoji will be replaced with its code, which looks like ``<:emoji:emoji_id>``, where the long string of numbers is the ID you need.
+- It is recommended to upload the emojis to the developer portal in order to save emoji space in your server. This also makes it simple to get your emoji code as it is displayed with the bots emoji in the emoji page in the developer portal.
+- If you prefer to have them in a serevr, you can get the emoji code ID by typing a ``\`` followed by the emoji's name in a server that has the emoji, like ``\:emoji:``. After sending the message, the raw emoji will be replaced with its code, which looks like ``<:emoji:emoji_id>``, where the long string of numbers is the ID you need.
+
+### Announcement Embed Settings
+- **Header**: Supports markdown. Default is "# Announcement"
+- **ImageURL**: URL to an image to be included with the announcement embed. If left empty, a default link is used.
+- **ImageLocation**: Image can be in the Embed Thumbnail or Main body.
+- **EmbedColor**: Choose your own custom color for the embed sidebar.
 
 When setting things up (prior to hitting Start for the first time), it is recommended that you close the program afterwards so that your settings are saved -- don't kill the process (if running under a debugger like Visual Studio).

@@ -24,7 +24,7 @@ A: Download the latest commit ([link to download page](http://nightly.link/Manu0
 ***
 
 ## General Program Usage
-For best use of ManuBot.NET, we recommend a clean installation of Atmosphère on your SD card with as few extras as needed.
+For best use of ZenBot.NET, we recommend a clean installation of Atmosphère on your SD card with as few extras as needed.
 * Dock your joycons and disable all extra controllers. It is also acceptable to [disconnect all controllers entirely](https://www.nintendo.co.uk/Support/Nintendo-Switch/How-to-Delete-Pairing-from-a-Nintendo-Switch-Console-1471336.html) from the system menu.
 * Ensure that your PC is on the same local network as your console without any VPN/DNS service running. If your router is dual banded, make sure your PC and console are on the same band. You should have a reliable Wi-Fi and internet connection as timing is important for these bots.
 * Disable Sleep Mode for your console. Official instructions [here](https://en-americas-support.nintendo.com/app/answers/detail/a_id/22353/~/how-to-change-the-sleep-mode-settings). Some games permit the use of the `AntiIdle` toggle which presses `B` periodically.
@@ -38,16 +38,18 @@ For best use of ManuBot.NET, we recommend a clean installation of Atmosphère on
 * All of your files need to be somewhere accessible to the bot. Do not put your bot files in OneDrive or other cloud folders.
 
 ## Mode and Settings
-* Mode and settings are set in the `config.json` file. The mode determines what game you are running the bots in.
+* Mode can be changed in the "Hub" tab, under BotConfig -> Mode. The program must be restarted for mode changes to take effect
+* All settings are store in the`config.json` file.
 * To generate a `config.json` file, open the program once and close it. The file will be in the same folder as where your `SysBot.exe` is.
-* All the settings should be edited in the GUI under the "Hub" tab. It is not recommended that you edit the `config.json` file, but if you must, do not do it with the program open since closing the program will overwrite any changes.
+* All the settings should be edited in the GUI under the "Hub" tab. It is not recommended that you edit the `config.json` file, but if you must, do NOT do so with the program open. If done with the program open, upon closing, the program will overwrite any changes made.
 * Compatible Modes are:
     - `0` for Let's Go Pikachu and Eevee
 	- `1` for Sword and Shield
     - `2` for Brilliant Diamond and Shining Pearl
     - `3` for Legends: Arceus
     - `4` for Scarlet and Violet
-* If you did this correctly, the game should be displayed in the header like "(LGPE)", "(SWSH)", "(BDSP)", "(LA)", or "(SV)". If you change the program mode, restart the program for the changes to take effect.
+    - `5` for Legends: Z-A
+* If you did this correctly, the game should be displayed in the header like "(LGPE)", "(SWSH)", "(BDSP)", "(LA)", "(SV)", or "(LZA).
 * You cannot mix bots from different games (e.g. both Sword and Shield can be on the same instance of the program, Sword and Brilliant Diamond cannot be on the same instance of the program). Run the bot for each game in a separate folder.
 * Adding a bot type that is not supported for the current mode will result in an error message.
 
@@ -59,8 +61,8 @@ For best use of ManuBot.NET, we recommend a clean installation of Atmosphère on
 
    - **Dark** – Uses the Windows 11 Dark Mode color palette
 
-   - **System** – Switches between Light and Dark based on your Windows OS settings (Windows 11 only)
-* Dark Mode also works on Windows 10. Older Windows versions are untested.
+   - **System** – Switches between Light and Dark based on your Windows OS settings (Windows 10+)
+* Dark Mode on older Windows versions is untested.
 
 ## In-Game Requirements  
 Ensure the game is set up correctly:  
